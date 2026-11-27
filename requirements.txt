@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+statsmodels>=0.14

@@ -1,0 +1,5 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+interface:
+  display_name: "Pairs Trading Research"
+  short_description: "Discover, backtest, and audit pairs trades"
+  default_prompt: "Use $pairs-trading-research to discover and validate pairs-trading candidates from my price data."
